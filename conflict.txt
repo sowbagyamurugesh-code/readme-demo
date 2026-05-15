@@ -1,1 +1,2 @@
-Create a merge conflict situation. Resolve the conflict and merge the changes between the branches. 
+Final merged content
+
